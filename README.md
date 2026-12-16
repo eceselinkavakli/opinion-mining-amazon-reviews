@@ -140,3 +140,7 @@ that baseline is always worth building first.
 
 Text Mining team project (Team 1) — Data Science & Business Analytics, Bologna
 Business School (2026).
+
+## Team
+
+Edoardo Cerri, Aziz Mohamed Rouached, Ani Llanaj, Ece Selin Kavakli
