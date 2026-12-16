@@ -34,8 +34,8 @@ train / validation / test sets.
    most frequent terms.
 2. **Preprocessing** — dropped neutral reviews, undersampled for class balance,
    built a binary `pos`/`neg` label.
-3. **Feature extraction** — TF-IDF vectorization (with bigrams) for the classical ML
-   models.
+3. **Feature extraction** — TF-IDF vectorization (unigrams, `min_df=7`) for the
+   classical ML models.
 4. **Classical ML** — Logistic Regression and Multinomial Naive Bayes, both tuned via
    `GridSearchCV` with a predefined train/validation split.
 5. **Deep learning** — a GRU recurrent network initialized with pretrained GloVe word
