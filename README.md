@@ -1,10 +1,11 @@
 # Opinion Mining on Amazon Reviews
 ### Traditional ML vs. Deep Learning vs. LLM Zero-Shot Prompting for Sentiment Classification
 
-A text mining project comparing four fundamentally different approaches to sentiment
-classification — TF-IDF + classical ML, a GRU neural network with pretrained GloVe
-embeddings, and zero-shot prompting with a small open-source LLM — on 300K Amazon
-Automotive product reviews, with statistical significance testing between models.
+A text mining project comparing three different approaches to sentiment
+classification — TF-IDF + classical ML (Logistic Regression and Naive Bayes), a GRU
+neural network with pretrained GloVe embeddings, and zero-shot prompting with a small
+open-source LLM — on 300K Amazon Automotive product reviews, with statistical
+significance testing between the trained models.
 
 ![Model metrics comparison](./model_metrics_comparison.png)
 
